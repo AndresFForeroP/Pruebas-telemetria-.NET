@@ -1,0 +1,6 @@
+@TelemetriaApi_HostAddress = http://localhost:5109
+
+GET {{TelemetriaApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

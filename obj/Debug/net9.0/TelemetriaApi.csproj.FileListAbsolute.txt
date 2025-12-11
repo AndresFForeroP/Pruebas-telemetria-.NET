@@ -42,3 +42,4 @@ C:\Proyectos\C#\TelemetriaApi\obj\Debug\net9.0\ref\TelemetriaApi.dll
 C:\Proyectos\C#\TelemetriaApi\bin\Debug\net9.0\traces-1765220600341.json
 C:\Proyectos\C#\TelemetriaApi\bin\Debug\net9.0\OpenTelemetry.Exporter.Prometheus.AspNetCore.dll
 C:\Proyectos\C#\TelemetriaApi\bin\Debug\net9.0\OpenTelemetry.Instrumentation.Runtime.dll
+C:\Proyectos\C#\TelemetriaApi\obj\Debug\net9.0\TelemetriaApi.sourcelink.json

@@ -13,6 +13,10 @@ builder.Services.AddOpenTelemetry()
         .AddAspNetCoreInstrumentation(options =>
         {
             options.RecordException = true;
+            options.EnrichWithHttpResponse = (activity, response) =>
+            {
+                activity.SetTag("http.response.status_code", response.StatusCode);
+            };
         })
         .AddHttpClientInstrumentation()
         .AddSource("MiAppWeb")
@@ -68,8 +72,6 @@ app.MapPost("/itemscreate", (ItemCreateDto dto) =>
 
     span?.SetTag("item.nombre", dto.name);
     span?.SetTag("item.valor", dto.price);
-
-    // Métricas personalizadas
     MiMetricas.ItemsCreatedCounter.Add(1);
     MiMetricas.ItemPriceHistogram.Record(dto.price, 
         new KeyValuePair<string, object?>("item.nombre", dto.name));

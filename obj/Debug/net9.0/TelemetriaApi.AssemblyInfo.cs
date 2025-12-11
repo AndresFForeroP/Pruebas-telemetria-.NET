@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TelemetriaApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c4ad8905040b3cb10a53ddf3df7be7753ba3a147")]
 [assembly: System.Reflection.AssemblyProductAttribute("TelemetriaApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TelemetriaApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
